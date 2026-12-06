@@ -5,7 +5,7 @@ aliases:
 tags:
   - session-notes
 created: 2026-12-05T18:31
-updated: 2026-12-05T19:57
+updated: 2026-12-05T23:39
 publish: true
 session-number: 14
 ---
@@ -54,4 +54,79 @@ session-number: 14
 		- [[Shane Three Sheets O Leary|Three Sheets]] - his siblings is missing. What about the dreams we keep sharing? What is the connection to this and Guy? 
 		- [[Shane Three Sheets O Leary|Three Sheets]], [[John Bullet]], and [[Cortana Dragonfire Elliott|Cortana]] can tell that there has been no change in magic
 		- [[Gorzod Montane|Gorzod]] - shares info about the sickle
-		- 
+	- What should we do
+		- [[Shane Three Sheets O Leary|Three Sheets]], [[Grimshaw]], [[Cortana Dragonfire Elliott|Cortana]] - Investigate [[Shane Three Sheets O Leary|Three Sheets]]' house
+		- [[Gorzod Montane|Gorzod]], [[Bill Iron Clad Elliott|Iron Clad]], [[John Bullet]] - Investigate the journal at the library
+		- [[Lee Valentine]] - back to his ship
+		- [[Fredrick J Fazbear|Fazbear]] and [[John Cook]] - To investigate sewers
+- [[Shane Three Sheets O Leary|Three Sheets]], [[Grimshaw]], [[Cortana Dragonfire Elliott|Cortana]] 
+	- They head to [[Bags Inn]] to investigate
+		- [[Jack]] punched the intruder
+		- [[Shane Three Sheets O Leary|Three Sheets]] picks a strange metal and passes out
+			- He see a vision of [[Jack]] passed out on his knees in a praying position
+			- Then he sees a sea of blood and Jack is in  a jagged crattor 
+			- There is a huge red monolith 
+			- A small red object lands in his hand and he brings it up to his face
+			- He says "this is for [[Gwen]]"
+		- [[Cortana Dragonfire Elliott|Cortana]] touches the dagger to the substance and she pass it out
+			- She is is in a dead forest with another black monolith
+			- A figure looks at her and she wakes up
+		- She wakes up and his [[Grimshaw]] with the dagger and stabs him unconscious
+		- [[Grimshaw]] sees a vision standing closer to the Grimm Reaper and he is not of his
+		- He wakes up with a big black scar
+		- He sends a message to [[Gorzod Montane|Gorzod]] to identify what the substance is
+	- Church
+		- [[Shane Three Sheets O Leary|Three Sheets]] and [[Grimshaw]] talk to the pastor
+		- They describe the events at [[Bags Inn]]
+		- Maybe they needed to wait for magic to disappear to such an extent that they can come back destroy it 
+		- The brother may be off world
+- [[Gorzod Montane|Gorzod]], [[Bill Iron Clad Elliott|Iron Clad]], [[John Bullet]] 
+	- We go the ancient language department at the university
+	- It is ran by [[Dr Théoden Highlya]] and is in his office
+		- [[Bill Iron Clad Elliott|Iron Clad]] knocks on the door and we enter
+		- The Letter is a mix of sea elf language (na tuv naureen?)
+		- The letter says Phi which probably deals which cult 
+		- You need the primordial and modern dwarven to understand ancient dwarven
+		- There is ancient dwemmer helmet on the shelf
+		- [[Gorzod Montane|Gorzod]] takes [[John Bullet]] to see [[Dr Jones]]  in the archeology department who is also a high elf
+		- [[Dr Théoden Highlya]] offers to pay him for the book for 7000 Gold
+	- [[Dr Jones]] was right next door and [[Gorzod Montane|Gorzod]] and [[John Bullet]] meet up with him
+		- The helmet in Trappinia which is an island north of the frozen waste, south of the east archipelago,  and far east
+		- Iron Clad walks in
+		- [[Gorzod Montane|Gorzod]] ask Ancient Bloodlines
+			- Montane's were apart of Orcish Empire
+			- The royal bloodlines came from families existing before weave was severed
+		- The bird is received from [[Shane Three Sheets O Leary|Shane]] and [[Gorzod Montane|Gorzod]] receives vial of substance
+		- [[The Weave War]] battle grounds
+			- The shadow lands is not allowed to be explored but was the bloodiest area in the wars 
+			- [[Bill Iron Clad Elliott|Iron Clad]] asks for an artifact from emerald jade from [[Dr Jones]]
+		- [[Bill Iron Clad Elliott|Iron Clad]] touches the bag of shards to the jar of substance
+			- He see a vison of technological city
+			- He see a giant green monolith that match the color of the shards
+			- Then he wakes up
+		- [[Dr Jones]] says the substance could have come from the [[Shadow Lands]]
+		- [[Dr Maria Pallia]] is the head of a geology and is elven
+		- [[Bill Iron Clad Elliott|Iron Clad]] goes to the [[Upper Room]]
+	- [[Dr Maria Pallia]] Office
+		- The jar of sand is from the [[Shadow Lands]]
+		- Sounds like temporal slippage or time echoes
+		- It doesn't match any material from this world
+		- Feronic metals came from a meteorite 20 years ago near [[Moria]] and the [[Shadow Lands]]. It was found in the mountains west of Moira
+		- You might be able to get to the [[Shadow Lands]] through the [[Canyons of Secrets]] but it is dangerous and defended by a Guardian
+		- The Guardian of the Canyon is a Basilisk 
+		- Soil samples from [[Shadow Lands]] are worth a ton
+		- [[Gorzod Montane|Gorzod]] got [[Dr Maria Pallia]] business card as he can get gunpowder from her
+- [[Lee Valentine]]
+	- Lee sends scouts to scout the [[Shadow Lands]]
+	- The Sea Elves capture [[Sizo]] in [[Kyremus]]
+	- [[Guy]] does help the police sometimes
+		- He seems Human but hard to tell
+		- He tries to avoid be detected
+	- [[Ya Voon CIty|Ya'Voon City]] 
+		- There are ghost stories here
+	- No Sea Elves near [[Tequasil Republic]]
+	- The [[Anti Chamber]] is completely sealed
+- [[Fredrick J Fazbear|Fazbear]] and [[John Cook]]
+	- Explore the sewers
+	- Where the ladder and door was in the bit, just disappeared like nothing was even there
+	- Lost Track Here
